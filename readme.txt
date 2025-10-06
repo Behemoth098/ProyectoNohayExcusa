@@ -47,17 +47,3 @@ La estructura del repositorio está organizada de la siguiente manera:
     ├── nosotros.html     # Página "Quiénes Somos".
     ├── productos.html    # Vista del Catálogo de Productos.
     └── register.html     # Vista del formulario de Registro de Usuario.
-
-
-🚀 Cómo Ejecutar el Proyecto
-Este proyecto es totalmente frontend y no requiere de un servidor o dependencias complejas.
-
-Clonar el repositorio:
-
-git clone [https://docs.github.com/es/repositories/creating-and-managing-repositories/quickstart-for-repositories](https://docs.github.com/es/repositories/creating-and-managing-repositories/quickstart-for-repositories)
-
-Navegar a la carpeta del proyecto:
-
-cd proyecto-nohayexcusa
-
-Abrir el archivo: Simplemente haz doble clic en el archivo INDEX.html en tu explorador de archivos. El sitio se abrirá automáticamente en tu navegador.
