@@ -1,70 +1,49 @@
-# Getting Started with Create React App
+🐺 NOHAYEXCUSA.CL | Plataforma E-commerce de Fitness
+🎯 Descripción del Proyecto
+NOHAYEXCUSA.CL es un proyecto de sitio web de comercio electrónico (E-commerce) desarrollado completamente con HTML, CSS y JavaScript (Vanilla). Su objetivo es simular la experiencia de compra de productos de fitness, nutrición y equipamiento deportivo.
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+El sitio promueve la filosofía de la "no excusa" al ofrecer una plataforma funcional con gestión de cuentas de usuario y un carrito de compras persistente.
 
-## Available Scripts
+✨ Características Principales
+Autenticación de Usuarios: Sistema completo de Registro y Login de usuarios con validaciones de formulario (edad, formato de email, etc.).
 
-In the project directory, you can run:
+Gestión de Sesión: Permite a los usuarios iniciar y cerrar sesión, mostrando dinámicamente el perfil en la navegación.
 
-### `npm start`
+E-commerce Frontend:
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+Catálogo de productos estático.
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+Funcionalidad de Añadir al Carrito.
 
-### `npm test`
+Visualización y gestión del carrito de compras (eliminar productos, ver total).
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+Simulación de confirmación de compra (solo para usuarios autenticados).
 
-### `npm run build`
+Persistencia de Datos: El estado de la sesión, las cuentas de usuario registradas y el contenido del carrito se almacenan utilizando localStorage.
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+Formulario de Contacto: Incluye un formulario con validación simple para que los usuarios envíen consultas.
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+🛠️ Tecnologías Utilizadas
+HTML5: Estructura de la aplicación.
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+CSS3: Estilización y diseño responsivo básico.
 
-### `npm run eject`
+JavaScript (Vanilla): Lógica de negocio, gestión de carritos, validación de formularios y manejo de la autenticación (localStorage).
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+📂 Estructura de Archivos
+La estructura del repositorio está organizada de la siguiente manera:
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
-
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
-
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
-
-## Learn More
-
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
-
-To learn React, check out the [React documentation](https://reactjs.org/).
-
-### Code Splitting
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
-
-### Analyzing the Bundle Size
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
-
-### Making a Progressive Web App
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
-
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+├── INDEX.html            # Página de inicio.
+├── css/
+│   └── style.css         # Hoja de estilos principal.
+├── images/               # Contiene los assets visuales (logo, banner, productos).
+├── js/
+│   ├── login.js          # Lógica de registro y autenticación (Login/Register).
+│   └── main.js           # Lógica principal (Carrito, Productos, Contacto, UI).
+└── pages/
+    ├── carrito.html      # Vista del Carrito de Compras.
+    ├── contacto.html     # Vista del Formulario de Contacto.
+    ├── login.html        # Vista del formulario de Inicio de Sesión.
+    ├── nosotros.html     # Página "Quiénes Somos".
+    ├── productos.html    # Vista del Catálogo de Productos.
+    └── register.html     # Vista del formulario de Registro de Usuario.
